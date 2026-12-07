@@ -1,4 +1,4 @@
-# Revisits to Locations
+# Subject Tracking Recursion Grid Map
 
 Shows **where animals return to most often**. The workflow lays a square grid over an EarthRanger
 subject group's GPS tracks and scores every cell by how many times the tracks pass through it
@@ -47,7 +47,7 @@ animal keeps coming back to.
 ```bash
 ./dev/recompile.sh --install          # first compile (new lock file)
 ./dev/recompile.sh --update           # later compiles (bumps VERSION.yaml)
-pixi run --manifest-path pixi.toml bash dev/pytest-cli.sh revisits_to_locations --all
+pixi run --manifest-path pixi.toml bash dev/pytest-cli.sh subject_tracking_recursion_grid_map --all
 ```
 
 The test cases replay a recorded Sample EarthRanger response (`dev/mock-io/`, Kruger Collars,

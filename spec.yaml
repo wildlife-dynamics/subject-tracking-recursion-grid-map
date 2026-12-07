@@ -1,7 +1,7 @@
-id: revisits_to_locations
+id: subject_tracking_recursion_grid_map
 
 metadata:
-  name: Revisits to Locations
+  name: Subject Tracking Recursion Grid Map
   description: >-
     Shows where animals in an EarthRanger subject group return to most often. A square grid
     is laid over each subject's GPS tracks and every cell is scored by how many times the
@@ -39,8 +39,8 @@ metadata:
       indicators:
         - name: Revisits to locations
   license: BSD-3-Clause
-  repository: https://github.com/wildlife-dynamics/revisits-to-locations
-  documentation: https://github.com/wildlife-dynamics/revisits-to-locations#readme
+  repository: https://github.com/wildlife-dynamics/subject-tracking-recursion-grid-map
+  documentation: https://github.com/wildlife-dynamics/subject-tracking-recursion-grid-map#readme
   readme: README.md
   keywords: [movement, recursion, revisits, ecograph, raster, grid, trajectories, earthranger]
   thumbnail: resources/thumbnail.png
