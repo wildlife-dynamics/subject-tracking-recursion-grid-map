@@ -42,13 +42,3 @@ animal keeps coming back to.
 
 - Access to an **EarthRanger** data source, set up as a connection.
 
-## Development
-
-```bash
-./dev/recompile.sh --install          # first compile (new lock file)
-./dev/recompile.sh --update           # later compiles (bumps VERSION.yaml)
-pixi run --manifest-path pixi.toml bash dev/pytest-cli.sh subject_tracking_recursion_grid_map --all
-```
-
-The test cases replay a recorded Sample EarthRanger response (`dev/mock-io/`, Kruger Collars,
-June 2025), so they run offline and in CI.
