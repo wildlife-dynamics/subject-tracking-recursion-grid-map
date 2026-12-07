@@ -12,7 +12,7 @@ sample-er-mock:
       data_source:
         name: Sample EarthRanger
     workflow_details:
-      name: Revisits to Locations - Kruger sample
+      name: Subject Tracking Recursion Grid Map - Kruger sample
       description: Sample EarthRanger data for testing
     time_range:
       since: '2025-06-01T00:00:00'
@@ -29,7 +29,7 @@ sample-er-mock-by-subject:
       data_source:
         name: Sample EarthRanger
     workflow_details:
-      name: Revisits to Locations - Kruger by subject
+      name: Subject Tracking Recursion Grid Map - Kruger by subject
       description: Sample EarthRanger data for testing
     time_range:
       since: '2025-06-01T00:00:00'

@@ -12,7 +12,7 @@ change the group or the dates, update that case's ``time_range`` to match.
 Start the Sample EarthRanger first (``curl -s http://127.0.0.1:8797/api/sample`` should
 answer), then from the repo root:
 
-    pixi run --manifest-path ecoscope-workflows-revisits-to-locations-workflow/pixi.toml \
+    pixi run --manifest-path ecoscope-workflows-subject-tracking-recursion-grid-map-workflow/pixi.toml \
         python dev/record_mock_observations.py
 """
 
@@ -26,7 +26,11 @@ from ecoscope.platform.connections import EarthRangerSourceConnection
 from ecoscope.platform.tasks.filter._filter import UTC_TIMEZONEINFO, TimeRange
 from ecoscope.platform.tasks.io._earthranger import get_subjectgroup_observations
 
-OUT = Path(__file__).parent / "mock-io" / "get-subjectgroup-observations.example-return.parquet"
+OUT = (
+    Path(__file__).parent
+    / "mock-io"
+    / "get-subjectgroup-observations.example-return.parquet"
+)
 
 
 def main() -> None:
@@ -60,7 +64,9 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     gdf.to_parquet(OUT)
     counts = gdf.groupby("extra__subject__name").size().to_dict()
-    print(f"Wrote {len(gdf)} fixes for {counts} to {OUT} ({OUT.stat().st_size / 1e6:.1f} MB)")
+    print(
+        f"Wrote {len(gdf)} fixes for {counts} to {OUT} ({OUT.stat().st_size / 1e6:.1f} MB)"
+    )
 
 
 if __name__ == "__main__":

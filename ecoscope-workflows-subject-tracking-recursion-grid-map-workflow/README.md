@@ -5,8 +5,8 @@
 
 ```yaml
 # fingerprint:
-artifacts_sha256_basic: 284706499e178dc32d1a5186146bc1ac01f5b76ea351a805684435edf250274b
-artifacts_sha256_strict: 3c34f28573e9b4eb74c731efaa11f69b1440a3230805842f5864e5e6006eb0c7
+artifacts_sha256_basic: 77609f46698c5d2301ea89a2b9e568cf41423fd0de72584b9fec3e50b2434aae
+artifacts_sha256_strict: a617d0acb2f233a88601acdaba5616a757f96e5b90736c7145ca41e400df6039
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-platform
@@ -18,10 +18,10 @@ installed_requirements:
   name: ecoscope-workflows-ext-custom
   version: {version: ==0.2.2}
 params_sha256: e6df1678df1d9a38dbfbc36802bdbe3a2780304bd2a03c6f44cf37233d7dcf73
-spec_sha256: 457b656c7e5a6e27f1ef33e074ee2866d6ac67e4a39186f25b991a0c8241c4e9
+spec_sha256: a98d7b01ed8202fe5fa5d4234dffb6f28b83920d4c0636510cec625156261ee2
 
 ```
 
-# ecoscope-workflows-revisits-to-locations-workflow
+# ecoscope-workflows-subject-tracking-recursion-grid-map-workflow
 
 ![](graph.png)
